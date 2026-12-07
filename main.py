@@ -62,6 +62,23 @@ CANDIDATES = [
         "sprouts 1 minute. Serve hot over noodles with chicken, egg, "
         "shallots and a squeeze of lime; golden, clear and bright."
     ),
+    (
+        "Gado-Gado Jakarta (serves 4)\n"
+        "Ingredients: 200 g cabbage shredded; 150 g bean sprouts; "
+        "150 g long beans in 4 cm pieces; 2 potatoes boiled and "
+        "cubed; 2 eggs hard-boiled; 200 g tofu fried in cubes; 1 "
+        "cucumber sliced; peanut sauce: 200 g roasted peanuts "
+        "ground, 3 garlic cloves, 5 bird chillies, 2 tbsp palm "
+        "sugar, 1 tsp tamarind, 1 tsp salt, 250 ml warm water.\n"
+        "Steps: 1) Blanch cabbage, sprouts and long beans 1-2 "
+        "minutes until just tender and still bright; drain well. "
+        "2) Pound peanuts, garlic, chillies, palm sugar and salt "
+        "to a coarse paste; stir in tamarind and warm water until "
+        "it pours like thick cream. 3) Arrange vegetables, potato, "
+        "tofu and egg on a platter; pour the sauce over generously. "
+        "Serve at once with prawn crackers; warm, nutty and "
+        "faintly sweet."
+    ),
 ]
 
 # Authentic Indonesian aromatics, technique and regional markers.
@@ -73,7 +90,7 @@ DONENESS = ("until", "tender", "golden", "clear", "separate", "dry",
             "tear", "fragrant", "rest")
 # Sensory pull: aroma, texture and taste.
 SENSORY = ("smells", "caramelised", "gloss", "fragrant", "golden",
-           "bright", "toasted", "warm chilli")
+           "bright", "toasted", "warm chilli", "nutty", "faintly sweet")
 
 
 def score(text):
